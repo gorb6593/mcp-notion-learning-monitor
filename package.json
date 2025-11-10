@@ -1,0 +1,50 @@
+{
+  "name": "mcp-notion-learning-monitor",
+  "version": "3.0.0",
+  "description": "🎯 MCP 기반 Notion 학습 자동화 시스템 - AI가 학습 패턴을 분석하고 맞춤형 피드백을 제공합니다",
+  "main": "index.js",
+  "scripts": {
+    "start:english": "./start-monitor.sh",
+    "start:backend": "./start-backend-monitor.sh",
+    "start:senior": "./start-senior-monitor.sh",
+    "start:fintech": "./start-fintech-monitor.sh",
+    "setup:english": "node setup-dashboard.js",
+    "setup:backend": "node setup-backend-dashboard.js",
+    "setup:senior": "node setup-senior-backend-dashboard.js",
+    "setup:fintech": "node setup-fintech-dashboard.js",
+    "guide:english": "node add-learning-guides.js",
+    "guide:fintech": "node add-fintech-learning-guides.js"
+  },
+  "keywords": [
+    "mcp",
+    "notion",
+    "learning",
+    "ai",
+    "education",
+    "productivity",
+    "automation",
+    "fintech",
+    "java",
+    "spring",
+    "backend",
+    "english",
+    "study",
+    "personal-growth"
+  ],
+  "author": "kiwoong",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/mcp-notion-learning-monitor.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.21.1",
+    "@notionhq/client": "^5.4.0",
+    "dotenv": "^17.2.3",
+    "exceljs": "^4.4.0"
+  }
+}
